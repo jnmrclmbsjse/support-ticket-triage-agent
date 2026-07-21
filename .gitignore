@@ -1,0 +1,8 @@
+# IDE
+.idea
+
+# My local dev docs
+dev-docs
+
+# Packages
+node_modules
